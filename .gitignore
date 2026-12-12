@@ -1,0 +1,15 @@
+# Java compiled files
+*.class
+
+# Maven build output
+**/target/
+
+# Eclipse files
+.metadata/
+**/.settings/
+**/.project
+**/.classpath
+
+# Environment secrets
+.env
+**/application-local.properties
